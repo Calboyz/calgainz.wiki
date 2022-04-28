@@ -18,3 +18,4 @@
 * To look at the profile page, click the Profile Page
 
 ## Release License
+https://github.com/Calboyz/calgainz/releases/tag/v1.0.0
