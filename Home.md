@@ -27,5 +27,8 @@
 * To look at the profile page, click the Profile Page
 ![](https://github.com/Calboyz/calgainz/blob/master/wiki/images/calgainz13.png)
 
+## Disclaimer
+There may be bugs in the web application that may hinder the experience. Please contact us if you find one.
+
 ## Release License
 https://github.com/Calboyz/calgainz/releases/tag/v1.0.0
