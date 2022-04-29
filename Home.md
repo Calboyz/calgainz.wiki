@@ -19,13 +19,13 @@
 * To add exercises, click "Add Exercise"
 ![](https://github.com/Calboyz/calgainz/blob/master/wiki/images/calgainz9.png)
 * Enter exercise name and calories, then click add
-![](https://github.com/Calboyz/calgainz/tree/master/wiki/images/calgainz10.png)
+![](https://github.com/Calboyz/calgainz/blob/master/wiki/images/calgainz10.png)
 * To change the date of calorie tracker, click the date and select a date
-![](https://github.com/Calboyz/calgainz/tree/master/wiki/images/calgainz11.png)
+![](https://github.com/Calboyz/calgainz/blob/master/wiki/images/calgainz11.png)
 * To look at the leader board, click "Leader Board" on navigation bar
-![](https://github.com/Calboyz/calgainz/tree/master/wiki/images/calgainz12.png)
+![](https://github.com/Calboyz/calgainz/blob/master/wiki/images/calgainz12.png)
 * To look at the profile page, click the Profile Page
-![](https://github.com/Calboyz/calgainz/tree/master/wiki/images/calgainz13.png)
+![](https://github.com/Calboyz/calgainz/blob/master/wiki/images/calgainz13.png)
 
 ## Release License
 https://github.com/Calboyz/calgainz/releases/tag/v1.0.0
