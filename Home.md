@@ -1,5 +1,11 @@
 # Welcome to the calgainz wiki!
 
+## Home
+* The name of our application is CalGainz
+* Our home page is our calorie counter
+![](https://github.com/Calboyz/calgainz/blob/master/wiki/images/calgainz7.png)
+* This application is used to track calories on a daily basis. Users are able to set a calorie goal for the day along with the food and exercises they do. If the user manages to meet their calorie goal, they will be given 10 points. The top 25 users with the most points will be displayed on the leaderboard page.
+
 ## Contact us
 * Skyler Kimura (skyler8@hawaii.edu)
 * Rafael Abitz (rabitz@hawaii.edu)
